@@ -18,54 +18,7 @@ interface ProjectItem {
 }
 
 const projects: ProjectItem[] = [
-  {
-    id: "proj-1",
-    num: "PROJECT 01",
-    name: "[ADD PROJECT NAME]",
-    category: "Full-Stack Web Platform / React / Next.js",
-    tech: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
-    role: "Lead Full-Stack Developer",
-    description: "Placeholder for primary web application. Designed for full-stack architecture, clean client UIs, and dynamic API endpoints.",
-    details: "Replace this project card with your actual live product or client platform built during your time as CTO & Co-Founder at CorePro Techno LLP or personal developments.",
-    isPlaceholder: true,
-    status: "PLACEHOLDER — READY TO EDIT",
-  },
-  {
-    id: "proj-2",
-    num: "PROJECT 02",
-    name: "[ADD PROJECT NAME]",
-    category: "PHP & Laravel Application",
-    tech: ["PHP", "Laravel", "MySQL", "Bootstrap / Tailwind"],
-    role: "Full-Stack Developer",
-    description: "Placeholder for backend-heavy software platform. Focused on custom MVC development, relational database schemas, and API integration.",
-    details: "Replace this card with your PHP/Laravel projects, software development work from Nass Online Practise or CorePro Techno LLP.",
-    isPlaceholder: true,
-    status: "PLACEHOLDER — READY TO EDIT",
-  },
-  {
-    id: "proj-3",
-    num: "PROJECT 03",
-    name: "[ADD PROJECT NAME]",
-    category: "Client Web Product & Digital Experience",
-    tech: ["HTML5", "CSS3", "JavaScript", "SEO / Analytics"],
-    role: "CTO / Technical Project Lead",
-    description: "Placeholder for custom client website development, technical planning, performance optimization and maintenance.",
-    details: "Add client websites managed under CorePro Techno LLP including technical decision-making and marketing integration.",
-    isPlaceholder: true,
-    status: "PLACEHOLDER — READY TO EDIT",
-  },
-  {
-    id: "proj-4",
-    num: "PROJECT 04",
-    name: "[ADD PROJECT NAME]",
-    category: "DevOps Infrastructure / Docker Lab",
-    tech: ["Linux", "Docker", "Nginx", "Git", "CI/CD"],
-    role: "DevOps Engineer (Target / Project)",
-    description: "Placeholder for personal DevOps hands-on lab environment, automated deployments, containerized microservices and CI/CD pipelines.",
-    details: "Document your Linux administration labs, Docker compose setups, GitHub Actions CI/CD workflows and Nginx reverse proxy configurations here.",
-    isPlaceholder: true,
-    status: "DEVOPS LAB PLACEHOLDER",
-  },
+  
 ];
 
 export default function Projects() {
